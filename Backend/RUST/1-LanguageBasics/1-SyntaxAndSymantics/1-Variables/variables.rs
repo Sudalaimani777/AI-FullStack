@@ -103,5 +103,8 @@ fn compound_type () {
     // Arrays :-
     println!("---- 2)Arrays :- ----");
     const DAYS: [&str; 7] = ["Mon", "Tues", "Wed", "Thurs", "Fri", "Sat", "Sun"];
-    println!("The total number of days in a week is {DAYS.length()}");
+    println!("The total number of days in a week is {}", DAYS.len());
+    println!("The first day of the week is {}", DAYS[0]);
+    println!("Method One :- The days in a week are {}, {}, {}, {}, {}, {}, {}", DAYS[0], DAYS[1], DAYS[2], DAYS[3], DAYS[4], DAYS[5], DAYS[6]); //Method One
+    println!("Method Two :- The days in a week are {DAYS:?}");
 }
