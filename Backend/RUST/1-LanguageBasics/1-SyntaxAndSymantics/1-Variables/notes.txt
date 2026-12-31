@@ -1,0 +1,15 @@
+1)Variables, Constants, and Data Types :-
+    In Rust variables are declared as "let" KW.
+
+    All variables are immutable by default.
+
+    If we want to make a variable mutable we need to use the KW called "mut"
+        let mut a = 5;
+    
+    Variables can also be patterned.
+
+    By default in Rust, variables are blocked scoped.
+
+    Rust also supports several types of variable attributes
+
+    
